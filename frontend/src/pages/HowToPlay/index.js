@@ -31,8 +31,8 @@ const HowToPlay = () => {
           py: 4, // 🔽 ลด padding บน–ล่าง
           backgroundColor: '#0a0a0a',
           backgroundImage: `
-            linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px)
+            linear-gradient(#ffffff08 1px, transparent 1px),
+            linear-gradient(90deg, #ffffff08 1px, transparent 1px)
           `,
           backgroundSize: '40px 40px',
         }}
@@ -56,7 +56,7 @@ const HowToPlay = () => {
 
           <Typography
             align="center"
-            sx={{ color: 'rgba(255,255,255,0.6)', mb: 4 }}
+            sx={{ color: '#ffffff99', mb: 4 }}
           >
             เรียนรู้ Git ผ่านเกมจำลองสถานการณ์
           </Typography>
@@ -66,21 +66,21 @@ const HowToPlay = () => {
             sx={{
               p: { xs: 3, md: 4 }, // 🔽 ลด padding
               borderRadius: '20px',
-              background: 'rgba(255,255,255,0.03)',
+              background: '#ffffff08',
               backdropFilter: 'blur(12px)',
-              border: '1px solid rgba(255,255,255,0.1)',
-              boxShadow: '0 8px 32px rgba(0,0,0,0.4)',
+              border: '1px solid #ffffff1a',
+              boxShadow: '0 8px 32px #00000066',
             }}
           >
             <Stack spacing={3}> {/* 🔽 ลด spacing */}
               {/* Step 1 */}
               <Stack direction="row" spacing={3} alignItems="flex-start">
-                <PsychologyIcon sx={{ color: 'rgba(255,255,255,0.6)', fontSize: 32 }} />
+                <PsychologyIcon sx={{ color: '#ffe60099', fontSize: 32 }} />
                 <Box>
                   <Typography sx={{ color: '#fff', fontWeight: 'bold', mb: 0.5 }}>
                     รับภารกิจจากเกม
                   </Typography>
-                  <Typography sx={{ color: 'rgba(255,255,255,0.75)', lineHeight: 1.6 }}>
+                  <Typography sx={{ color: '#ffffffbf', lineHeight: 1.6 }}>
                     อ่านสถานการณ์ที่เกมกำหนดให้ เพื่อเข้าใจปัญหาในโปรเจกต์
                   </Typography>
                 </Box>
@@ -88,12 +88,12 @@ const HowToPlay = () => {
 
               {/* Step 2 */}
               <Stack direction="row" spacing={3} alignItems="flex-start">
-                <TerminalIcon sx={{ color: 'rgba(255,255,255,0.6)', fontSize: 32 }} />
+                <TerminalIcon sx={{ color: '#ffe60099', fontSize: 32 }} />
                 <Box>
                   <Typography sx={{ color: '#fff', fontWeight: 'bold', mb: 0.5 }}>
                     ใช้คำสั่ง Git จริง
                   </Typography>
-                  <Typography sx={{ color: 'rgba(255,255,255,0.75)', lineHeight: 1.6 }}>
+                  <Typography sx={{ color: '#ffffffbf', lineHeight: 1.6 }}>
                     พิมพ์คำสั่ง Git ผ่าน Terminal เช่น
                     <Box component="span" sx={{ fontFamily: 'monospace', color: '#fff' }}>
                       {' '}git add, git commit
@@ -104,12 +104,12 @@ const HowToPlay = () => {
 
               {/* Step 3 */}
               <Stack direction="row" spacing={3} alignItems="flex-start">
-                <PlayCircleOutlineIcon sx={{ color: 'rgba(255,255,255,0.6)', fontSize: 32 }} />
+                <PlayCircleOutlineIcon sx={{ color: '#ffe60099', fontSize: 32 }} />
                 <Box>
                   <Typography sx={{ color: '#fff', fontWeight: 'bold', mb: 0.5 }}>
                     ดูผลลัพธ์แบบ Visual
                   </Typography>
-                  <Typography sx={{ color: 'rgba(255,255,255,0.75)', lineHeight: 1.6 }}>
+                  <Typography sx={{ color: '#ffffffbf', lineHeight: 1.6 }}>
                     แสดง Commit Graph และโครงสร้าง Branch
                   </Typography>
                 </Box>
@@ -117,12 +117,12 @@ const HowToPlay = () => {
 
               {/* Step 4 */}
               <Stack direction="row" spacing={3} alignItems="flex-start">
-                <CheckCircleIcon sx={{ color: 'rgba(255,255,255,0.6)', fontSize: 32 }} />
+                <CheckCircleIcon sx={{ color: '#ffe60099', fontSize: 32 }} />
                 <Box>
                   <Typography sx={{ color: '#fff', fontWeight: 'bold', mb: 0.5 }}>
                     ผ่านด่านและเลเวลอัป
                   </Typography>
-                  <Typography sx={{ color: 'rgba(255,255,255,0.75)', lineHeight: 1.6 }}>
+                  <Typography sx={{ color: '#ffffffbf', lineHeight: 1.6 }}>
                     ปลดล็อกด่านใหม่และเพิ่มความท้าทาย
                   </Typography>
                 </Box>
@@ -133,11 +133,11 @@ const HowToPlay = () => {
           {/* Floating Decoration */}
           <Paper
             sx={{
-              mt: 3, // 🔽 ลดระยะ
+              mt: 3, 
               mx: 'auto',
               width: '260px',
               p: 2,
-              backgroundColor: 'rgba(0,0,0,0.7)',
+              backgroundColor: '#000000b3',
               border: '1px solid #333',
               borderRadius: '10px',
               animation: `${float} 6s ease-in-out infinite`,

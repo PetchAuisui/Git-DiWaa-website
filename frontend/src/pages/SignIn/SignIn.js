@@ -104,7 +104,7 @@ const SignIn = ({ redirectTo = '/' }) => {
             left: 0,
             right: 0,
             height: '400px',
-            background: 'radial-gradient(circle at 50% 0%, rgba(255, 215, 0, 0.15), transparent 50%)',
+            background: 'radial-gradient(circle at 50% 0%, #ffd70026, transparent 50%)',
             pointerEvents: 'none',
           },
         }}
@@ -119,8 +119,8 @@ const SignIn = ({ redirectTo = '/' }) => {
               alignItems: 'center',
               bgcolor: 'rgba(20, 20, 20, 0.95)',
               borderRadius: 4,
-              border: '1px solid rgba(255, 215, 0, 0.1)',
-              boxShadow: '0 8px 32px rgba(0, 0, 0, 0.8)',
+              border: '1px solid #ffd7001a',
+              boxShadow: '0 8px 32px #000000cc',
               backdropFilter: 'blur(10px)',
               animation: 'fadeInUp 0.6s ease-out',
               '@keyframes fadeInUp': {
@@ -143,7 +143,7 @@ const SignIn = ({ redirectTo = '/' }) => {
               sx={{ 
                 height: 80, 
                 mb: 2, 
-                filter: 'drop-shadow(0 0 10px rgba(255, 215, 0, 0.3))',
+                filter: 'drop-shadow(0 0 10px #ffd7004d)',
                 transition: 'transform 0.3s ease',
                 '&:hover': { transform: 'scale(1.05)' }
               }}
@@ -158,7 +158,7 @@ const SignIn = ({ redirectTo = '/' }) => {
               align="center"
               sx={{ 
                 color: '#FFD700',
-                textShadow: '0 0 15px rgba(255, 215, 0, 0.3)' 
+                textShadow: '0 0 15px #ffd7004d' 
               }}
             >
               เข้าสู่ระบบ
@@ -168,7 +168,7 @@ const SignIn = ({ redirectTo = '/' }) => {
             <Typography 
               variant="body2" 
               align="center"
-              sx={{ color: 'rgba(255,255,255,0.5)', mb: 4 }}
+              sx={{ color: '#ffffff80', mb: 4 }}
             >
               เข้าสู่ระบบเพื่อเริ่มการผจญภัยใน Git Di Waa
             </Typography>
@@ -205,17 +205,17 @@ const SignIn = ({ redirectTo = '/' }) => {
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
                 disabled={loading}
-                InputLabelProps={{ style: { color: 'rgba(255,255,255,0.7)' } }}
+                InputLabelProps={{ style: { color: '#ffffffb3' } }}
                 sx={{
                   '& .MuiOutlinedInput-root': {
                     color: 'white',
                     backgroundColor: 'rgba(255,255,255,0.03)',
                     '& fieldset': { borderColor: 'rgba(255, 215, 0, 0.2)' },
-                    '&:hover fieldset': { borderColor: 'rgba(255, 215, 0, 0.5)' },
+                    '&:hover fieldset': { borderColor: '#ffd70080' },
                     '&.Mui-focused fieldset': { borderColor: '#FFD700' },
                     '&.Mui-disabled': { 
                       color: 'rgba(255,255,255,0.3)',
-                      '& fieldset': { borderColor: 'rgba(255, 215, 0, 0.1)' }
+                      '& fieldset': { borderColor: '#ffd7001a' }
                     }
                   },
                   mb: 2
@@ -235,7 +235,7 @@ const SignIn = ({ redirectTo = '/' }) => {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 disabled={loading}
-                InputLabelProps={{ style: { color: 'rgba(255,255,255,0.7)' } }}
+                InputLabelProps={{ style: { color: '#ffffffb3' } }}
                 InputProps={{
                   endAdornment: (
                     <InputAdornment position="end">
@@ -244,7 +244,7 @@ const SignIn = ({ redirectTo = '/' }) => {
                         edge="end"
                         disabled={loading}
                         sx={{ 
-                          color: 'rgba(255,255,255,0.5)',
+                          color: '#ffffff80',
                           '&:hover': { color: '#FFD700' }
                         }}
                       >
@@ -256,13 +256,13 @@ const SignIn = ({ redirectTo = '/' }) => {
                 sx={{
                   '& .MuiOutlinedInput-root': {
                     color: 'white',
-                    backgroundColor: 'rgba(255,255,255,0.03)',
-                    '& fieldset': { borderColor: 'rgba(255, 215, 0, 0.2)' },
-                    '&:hover fieldset': { borderColor: 'rgba(255, 215, 0, 0.5)' },
+                    backgroundColor: '#ffffff08',
+                    '& fieldset': { borderColor: '#ffd70033' },
+                    '&:hover fieldset': { borderColor: '#ffd70080' },
                     '&.Mui-focused fieldset': { borderColor: '#FFD700' },
                     '&.Mui-disabled': { 
                       color: 'rgba(255,255,255,0.3)',
-                      '& fieldset': { borderColor: 'rgba(255, 215, 0, 0.1)' }
+                      '& fieldset': { borderColor: '#ffd7001a' }
                     }
                   },
                 }}
@@ -282,15 +282,15 @@ const SignIn = ({ redirectTo = '/' }) => {
                   color: '#000',
                   fontWeight: 'bold',
                   fontSize: '1rem',
-                  boxShadow: '0 4px 15px rgba(255, 215, 0, 0.3)',
+                  boxShadow: '0 4px 15px #ffd7004d',
                   '&:hover': {
                     bgcolor: '#FFC700',
-                    boxShadow: '0 6px 20px rgba(255, 215, 0, 0.5)',
+                    boxShadow: '0 6px 20px #ffd70080',
                     transform: 'translateY(-2px)'
                   },
                   '&:disabled': {
-                    bgcolor: 'rgba(255, 215, 0, 0.3)',
-                    color: 'rgba(255,255,255,0.3)'
+                    bgcolor: '#ffd7004d',
+                    color: '#ffffff4d'
                   },
                   transition: 'all 0.3s ease',
                   position: 'relative'
@@ -311,7 +311,7 @@ const SignIn = ({ redirectTo = '/' }) => {
                     to="/password_reset" 
                     variant="body2" 
                     sx={{ 
-                      color: 'rgba(255,255,255,0.6)', 
+                      color: '#ffffff99', 
                       textDecoration: 'none', 
                       transition: 'color 0.2s',
                       '&:hover': { color: '#FFD700' } 

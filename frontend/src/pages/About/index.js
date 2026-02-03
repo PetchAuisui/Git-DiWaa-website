@@ -51,7 +51,7 @@ export default function About() {
             right: 0,
             height: "400px",
             background:
-              "radial-gradient(circle at 50% 0%, rgba(253, 216, 53, 0.2), transparent 50%)",
+              "radial-gradient(circle at 50% 0%, #fdd83533, transparent 50%)",
             pointerEvents: "none",
           },
         }}
@@ -129,11 +129,11 @@ export default function About() {
                 <Card
                   sx={{
                     height: "100%",
-                    background: "rgba(20,20,20,0.95)",
+                    background: "#141414f2",
                     borderRadius: { xs: 2, md: 3 },
                     textAlign: "center",
-                    border: "1px solid rgba(255,255,255,0.05)",
-                    boxShadow: "0 0 20px rgba(255,235,59,0.05)",
+                    border: "1px solid #ffffff0d",
+                    boxShadow: "0 0 20px #ffeb3b0d",
                     transition: "all 0.4s cubic-bezier(0.4, 0, 0.2, 1)",
                     position: "relative",
                     overflow: "hidden",
@@ -149,7 +149,7 @@ export default function About() {
                     },
                     "&:hover": {
                       transform: "translateY(-8px)",
-                      border: "1px solid rgba(253, 216, 53, 0.3)",
+                      border: "1px solid #fdd8354d",
                       "&::before": {
                         left: "100%",
                       },
