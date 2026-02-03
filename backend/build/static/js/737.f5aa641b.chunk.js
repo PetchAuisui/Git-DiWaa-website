@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkbase=self.webpackChunkbase||[]).push([[737],{9737:function(e,t,n){n.r(t);n(2791);var i=n(1087),s=n(184);t.default=function(){return(0,s.jsxs)("div",{style:{position:"absolute",left:0,top:0,bottom:0,right:0,display:"flex",justifyContent:"center",alignItems:"center",flexDirection:"column"},children:[(0,s.jsx)("h2",{children:"Cool Landing Page"}),(0,s.jsx)("div",{children:(0,s.jsx)(i.rU,{to:"/home",children:"Home"})})]})}}}]);
+//# sourceMappingURL=737.f5aa641b.chunk.js.map
